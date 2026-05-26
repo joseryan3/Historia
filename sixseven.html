@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-bt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function balao(x) {
+            switch (x) {
+                case 1:
+                    document.getElementById("balao1").style.display = "block";
+                    break;
+                case 2:
+                    document.getElementById("balao2").style.display = "block";
+                    break;
+                case 3:
+                    document.getElementById("balao3").style.display = "block";
+                    break;
+                case 4:
+                    document.getElementById("balao4").style.display = "block";
+                    document.getElementById("balao44").style.display = "block";
+                    break;
+            }
+        }
+        function sair() {
+            document.getElementById("balao1").style.display = "none";
+            document.getElementById("balao2").style.display = "none";
+            document.getElementById("balao3").style.display = "none";
+            document.getElementById("balao4").style.display = "none";
+            document.getElementById("balao44").style.display = "none";
+        }
+    </script>
+
+</head>
+
+<body>
+    <div class="comic">
+        <div>
+            <img src="img/OIP.webp" onmouseover="balao(1)" onmouseout="sair()" class="icone">
+            <img src="img/BALAO1.png" id="balao1">
+            <img src="img/quadrinho_1-separado.png" class="fundo" alt="sixseven">
+        </div>
+        <div>
+            <img src="img/OIP.webp" onmouseover="balao(2)" onmouseout="sair()" class="icone2">
+            <img src="img/balao2.png" id="balao2">
+            <img src="img/quadrinho_separado_2.png" class="fundo" alt="sixseven">
+        </div>
+        <div>
+            <img src="img/OIP.webp" onmouseover="balao(3)" onmouseout="sair()" class="icone3">
+            <img src="img/balaofigth.png" id="balao3">
+            <img src="img/quadrinho_separado_3.png" class="fundo" alt="sixseven">
+        </div>
+
+        <div>
+            <img src="img/OIP.webp" onmouseover="balao(4)" onmouseout="sair()" class="icone4">
+            <img src="img/balao3-Photoroom.png" id="balao44">
+            <img src="img/BALAO7-Photoroom.png" id="balao4">
+            <img src="img/quadrinho_separado_4.png" class="fundo" alt="sixseven">
+        </div>
+    </div>
+</body>
+
+</html>

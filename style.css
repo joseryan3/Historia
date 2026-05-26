@@ -1,0 +1,201 @@
+@charset "UTF-8";
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    width: 100vw;
+    color: #ffffff;
+    background: radial-gradient(circle at center, #1613A1 0%, #060244 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.comic {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 18px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: stretch;
+    background: rgba(255,255,255,0.02);
+    border-radius: 10px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+}
+
+.comic div{
+    position: relative;
+    aspect-ratio: 16/9;
+    overflow: visible;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icone, .icone2, .icone3, .icone4{
+    position: absolute;
+    width: 28px;
+    right: 3%;
+    top: 3%;
+    z-index: 8;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: center;
+    background: linear-gradient(45deg, #0011fc, #00ccf0, #41dcff, #8fb2ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    margin: 20px 0;
+    font-family: 'Arial Black', sans-serif;
+    animation: pulse 2s infinite;
+}
+.comece{
+    text-align: center;
+    
+}
+
+.comece button {
+    background-color: rgb(48, 40, 40);
+    border-radius: 20px;
+    border: 2px solid rgb(224, 17, 17);
+    width: 150px;
+    height: 100px;
+    margin: 0 auto;
+    padding: 20px;
+    top: 5px;
+    left: 10%;
+    position: relative;
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+    font-family: 'Arial Black', sans-serif;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.comece button:hover {
+    transform: rotate(360deg);
+    box-shadow: 0 0 20px rgba(0,255,255,0.8);
+}
+.fundo {
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+    border: 3px solid #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(255,255,255,0.5), inset 0 0 10px rgba(0,0,0,0.5);
+    background-color: transparent;
+    z-index: 1;
+}
+
+
+
+.temporada2 button {
+    background-color: rgb(221, 221, 221);
+    border-radius: 20px;
+    border: 2px solid rgb(224, 17, 17);
+    width: 500px;
+    height: 70px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+    font-family: 'Arial Black', sans-serif;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+}
+.temporada2 button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(247, 3, 3, 0.8);
+}
+
+/* Balões posicionados em porcentagem para manter posição relativa ao painel */
+#balao1{
+    position: absolute;
+    width: 36%;
+    left: 4%;
+    bottom: 3%;
+    display: none;
+    z-index: 12;
+}
+
+#balao2{
+    position: absolute;
+    width: 36%;
+    left: 30%;
+    bottom: 65%;
+    display: none;
+    z-index: 12;
+}
+
+#balao3{
+    position: absolute;
+    width: 46%;
+    right: 4%;
+    top:60%;
+    display: none;
+    z-index: 12;
+}
+#balao4 {
+    position: absolute;
+    width: 36%;
+    right: 4%;
+    bottom: 9%;
+    display: none;
+    z-index: 12;
+}
+#balao44 {
+    position: absolute;
+    width: 32%;
+    left: 1%;
+    bottom: 53%;
+    display: none;
+    z-index: 12;
+}
+
+
+
+
+.icone2{
+    position: absolute;
+    width: 30px;
+    right: 15px;
+    top: 14px;
+}
+
+.icone3{
+    position: absolute;
+    width: 30px;
+    right: 24px;
+    top: 5px;
+}
+
+
+.icone4{
+    position: absolute;
+    width: 30px;
+    right: 15px;
+    top: 5px;
+}
+
